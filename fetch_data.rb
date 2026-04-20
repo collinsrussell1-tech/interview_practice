@@ -7,7 +7,9 @@ def fetch_users
   users = JSON.parse(response)
 
   users.each do |user|
+   if user["email"].end_with?(".net")
     puts "Name: #{user["name"]}, Email: #{user["email"]}"
+   end
   end
 end
 
